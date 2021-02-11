@@ -34,7 +34,8 @@ There are several tabs in the template. Go to one you find interesting.
     1. in the next empty column, name the column "Top Organism" or something similar
     2. go to the data, sort Z -> A by the first quantitative data column
     3. go back to the function tab and paste: =VLOOKUP("*"&C2&"*",data!B:C,2,FALSE) into the second row, just below "Top Organism"
-    3. Fill down as step 3 above
+    4. Fill down as step 3 above
+    5. to get the value for the top organism, create and name a new column, paste and fill: =VLOOKUP("*"&C2&"*",data!B:C,3,FALSE)
 
 Now in the function tab, select all the data (CTRL + A), copy (CTRL + C), right click - paste values
 
