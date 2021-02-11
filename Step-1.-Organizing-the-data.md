@@ -23,11 +23,32 @@
 There are several tabs in the template. Go to one you find interesting.
 * Get counts of keywords: 
     1. in the next empty column, name the column "Counts" or something similar
-    2. Paste =COUNTIF(data!$B:$B,"*"&$C2&"*") into the second row, just below "Counts"
-    3. In the lower right corner, grab the little black square, drag and fill. Or 
-* IF you have organism data, get the top organism: 
+    2. Paste: =COUNTIF(data!$B:$B,"*"&$C2&"*") into the second row, just below "Counts"
+    3. In the lower right corner, grab the little black square, drag and fill down OR scroll to bottom, hold down shift, click the cell, type CTRL + D 
+* Get the sum of quantitative data for your keywords
+    1. in the next empty column, name the column "Counts" or something similar
+    2. Paste: =SUMIF(data!B:B,"*"&$C2&"*",data!D:D)
+    3. Fill down as step 3 above
+
+* IF you have organism data, get the top organism for that data: 
     1. in the next empty column, name the column "Top Organism" or something similar
-    2. Paste =VLOOKUP("*"&C2&"*",data!B:C,2,FALSE) into the second row, just below "Top Organism"
+    2. go to the data, sort Z -> A by the first quantitative data column
+    3. go back to the function tab and paste: =VLOOKUP("*"&C2&"*",data!B:C,2,FALSE) into the second row, just below "Top Organism"
+    3. Fill down as step 3 above
+
+Now in the function tab, select all the data (CTRL + A), copy (CTRL + C), right click - paste values
+
+* If you have multiple quantitative data 
+    1. Give the new sum column a name, 
+    2. As before Paste: =SUMIF(data!B:B,"*"&$C2&"*",data!D:D) but replace D:D in data!D:D with whatever column letter has the data you want
+    3. Copy and paste values
+    4. For organisms, first sort the column of data you just summed above by Z - A (descending) in your data sheet 
+    5. repeat the steps as described above, make sure to give the new column a different name eg "Top Organism by RPKM"
+    6. copy all and paste values
+
+
+
+
 
 
 
