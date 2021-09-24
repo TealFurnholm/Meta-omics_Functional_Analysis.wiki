@@ -17,7 +17,7 @@
 >    1. Function ID (K01234, 1.1.1.111, GO:1901574, IPR022998, PF06640, DEHYDROGENASE-RXN, ... etc)
 >    2. Gene/compound/function/protein description-name (eg. glutamyl-tRNA synthetase)
 >    3. Organism/lineage ( BACTERIA;CYANOBACTERIA;UNCLASSIFIED_CYANOBACTERIA_CLASS;CHROOCOCCALES;MICROCYSTACEAE;MICROCYSTIS )
->    4.+ Gene counts, RPKM, log fold change... etc.
+>    4. additional columns: Gene counts, RPKM, log fold change... etc.
 
 ### Keyword Analysis
 There are several tabs in the template. Go to one you find interesting.
